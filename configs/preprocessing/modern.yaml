@@ -1,0 +1,16 @@
+# Preprocessing configuration for modern (high-quality) images
+
+preprocessing:
+  image_size: [640, 640]
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+  enhance_contrast: false
+  denoise: false
+
+# Standard augmentation for modern images
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation_range: 15
+  brightness_range: [0.8, 1.2]
+  zoom_range: [0.9, 1.1]

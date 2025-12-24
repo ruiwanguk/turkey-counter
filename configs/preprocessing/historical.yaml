@@ -1,0 +1,16 @@
+# Preprocessing configuration for historical (low-quality) images
+
+preprocessing:
+  image_size: [640, 640]
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+  enhance_contrast: true  # CLAHE for better contrast
+  denoise: true  # Denoising for historical artifacts
+
+# More aggressive augmentation for limited historical data
+augmentation:
+  horizontal_flip: true
+  vertical_flip: true  # Historical images may have varied orientations
+  rotation_range: 30
+  brightness_range: [0.6, 1.4]
+  zoom_range: [0.7, 1.3]
